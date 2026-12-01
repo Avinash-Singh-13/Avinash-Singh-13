@@ -1,59 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="230" viewBox="0 0 590 230" role="img" aria-label="FinBoard Dashboard: Customizable real-time finance dashboard with drag-and-drop widgets: stock cards, paginated tables and charts, auto-refresh and light / dark themes.">
-  <title>FinBoard Dashboard: Customizable real-time finance dashboard with drag-and-drop widgets: stock cards, paginated tables and charts, auto-refresh and light / dark themes.</title>
-  <defs>
-    <linearGradient id="pfinboardbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#0d0a24"/>
-    </linearGradient>
-    <filter id="pfinboardblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
-    <linearGradient id="pfinboardglass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
-    </linearGradient>
-    <linearGradient id="pfinboardedge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.30"/>
-    </linearGradient>
-    <linearGradient id="pfinboardtext" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#93c5fd"/><stop offset="0.5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#f9a8d4"/>
-    </linearGradient>
-    <clipPath id="pfinboardclip"><rect width="590" height="230" rx="22"/></clipPath>
-  </defs>
-  <g clip-path="url(#pfinboardclip)">
-    <rect width="590" height="230" fill="url(#pfinboardbg)"/>
-    <g filter="url(#pfinboardblur)" opacity="0.85">
-      
-      <circle cx="90" cy="60" r="110" fill="#0d9488">
-        <animate attributeName="cx" values="90;120;90" dur="13s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="60;80;60" dur="13s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="510" cy="190" r="120" fill="#2563eb">
-        <animate attributeName="cx" values="510;480;510" dur="15s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="190;170;190" dur="15s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-  </g>
-  
-    <rect x="8" y="8" width="574" height="214" rx="20" fill="url(#pfinboardglass)"/>
-    <rect x="8.75" y="8.75" width="572.5" height="212.5" rx="20" fill="none" stroke="url(#pfinboardedge)" stroke-width="1.5"/>
-    <rect x="24" y="9" width="542" height="1" fill="#ffffff" opacity="0.35"/>
-  <text x="32" y="58" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26">📊</text>
-  <text x="72" y="56" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">FinBoard Dashboard</text>
-  <g transform="translate(486,36)"><rect width="74" height="26" rx="13" fill="#22c55e" fill-opacity="0.18" stroke="#4ade80" stroke-opacity="0.6"/>
-    <circle cx="16" cy="13" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
-    <text x="45" y="18" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#86efac">LIVE</text></g>
-  <text x="32" y="96" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">Customizable real-time finance dashboard with drag-and-drop widgets:</text><text x="32" y="118" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">stock cards, paginated tables and charts, auto-refresh and light /</text><text x="32" y="140" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">dark themes.</text>
-  <g transform="translate(32,180)">
-      <rect width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="38" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">Next.js</text>
-    </g><g transform="translate(115,180)">
-      <rect width="98" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="49" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">TypeScript</text>
-    </g><g transform="translate(220,180)">
-      <rect width="69" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="34.5" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">Charts</text>
-    </g><g transform="translate(296,180)">
-      <rect width="91" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="45.5" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">REST APIs</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="230" viewBox="0 0 590 230" role="img" aria-label="FinBoard Dashboard: Customizable real-time finance dashboard with drag-and-drop widgets: stock cards, paginated tables and charts, auto-refresh and light/dark themes.">
+<title>FinBoard Dashboard: Customizable real-time finance dashboard with drag-and-drop widgets: stock cards, paginated tables and charts, auto-refresh and light/dark themes.</title>
+<defs>
+<linearGradient id="pfinboardg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b0e"/><stop offset="1" stop-color="#15161a"/></linearGradient>
+<linearGradient id="pfinboardp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient>
+<linearGradient id="pfinboarde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.18"/></linearGradient>
+<filter id="pfinboardb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="41"/></filter>
+<clipPath id="pfinboardc"><rect width="590" height="230" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#pfinboardc)">
+<rect width="590" height="230" fill="url(#pfinboardg)"/>
+<g filter="url(#pfinboardb)"><circle cx="71" cy="12" r="127" fill="#ffffff" opacity="0.07"/><circle cx="543" cy="230" r="138" fill="#9ca3af" opacity="0.08"/></g>
+<rect x="0.5" y="0.5" width="589" height="229" rx="20" fill="url(#pfinboardp)" stroke="url(#pfinboarde)"/>
+<text x="30" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="650" fill="#f4f4f5" text-anchor="start">FinBoard Dashboard</text><rect x="498" y="32" width="62" height="24" rx="12" fill="#ffffff" fill-opacity="0.9"/><circle cx="512" cy="44" r="3.5" fill="#0b0b0e"/><text x="521" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0b0b0e" text-anchor="start">LIVE</text><text x="30" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#b4b4bb" text-anchor="start">Customizable real-time finance dashboard with drag-and-drop widgets:</text><text x="30" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#b4b4bb" text-anchor="start">stock cards, paginated tables and charts, auto-refresh and</text><text x="30" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#b4b4bb" text-anchor="start">light/dark themes.</text><rect x="30" y="180" width="68" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="64.0" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">Next.js</text><rect x="106" y="180" width="88" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="150.0" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">TypeScript</text><rect x="202" y="180" width="61" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="232.5" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">Charts</text><rect x="271" y="180" width="81" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="311.5" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">REST APIs</text>
+</g>
 </svg>

@@ -1,62 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="230" viewBox="0 0 590 230" role="img" aria-label="Smart Self-Checkout: Retail self-checkout: scan barcodes with the phone camera, pay by card / UPI / Razorpay, get a GST invoice with a signed QR exit pass. Staff dashboard for inventory, sales and refunds.">
-  <title>Smart Self-Checkout: Retail self-checkout: scan barcodes with the phone camera, pay by card / UPI / Razorpay, get a GST invoice with a signed QR exit pass. Staff dashboard for inventory, sales and refunds.</title>
-  <defs>
-    <linearGradient id="psmartselfcheckoutbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#0d0a24"/>
-    </linearGradient>
-    <filter id="psmartselfcheckoutblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
-    <linearGradient id="psmartselfcheckoutglass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
-    </linearGradient>
-    <linearGradient id="psmartselfcheckoutedge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.30"/>
-    </linearGradient>
-    <linearGradient id="psmartselfcheckouttext" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#93c5fd"/><stop offset="0.5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#f9a8d4"/>
-    </linearGradient>
-    <clipPath id="psmartselfcheckoutclip"><rect width="590" height="230" rx="22"/></clipPath>
-  </defs>
-  <g clip-path="url(#psmartselfcheckoutclip)">
-    <rect width="590" height="230" fill="url(#psmartselfcheckoutbg)"/>
-    <g filter="url(#psmartselfcheckoutblur)" opacity="0.85">
-      
-      <circle cx="90" cy="60" r="110" fill="#2563eb">
-        <animate attributeName="cx" values="90;120;90" dur="13s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="60;80;60" dur="13s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="510" cy="190" r="120" fill="#7c3aed">
-        <animate attributeName="cx" values="510;480;510" dur="15s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="190;170;190" dur="15s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-  </g>
-  
-    <rect x="8" y="8" width="574" height="214" rx="20" fill="url(#psmartselfcheckoutglass)"/>
-    <rect x="8.75" y="8.75" width="572.5" height="212.5" rx="20" fill="none" stroke="url(#psmartselfcheckoutedge)" stroke-width="1.5"/>
-    <rect x="24" y="9" width="542" height="1" fill="#ffffff" opacity="0.35"/>
-  <text x="32" y="58" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26">🛒</text>
-  <text x="72" y="56" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Smart Self-Checkout</text>
-  <g transform="translate(486,36)"><rect width="74" height="26" rx="13" fill="#22c55e" fill-opacity="0.18" stroke="#4ade80" stroke-opacity="0.6"/>
-    <circle cx="16" cy="13" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
-    <text x="45" y="18" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#86efac">LIVE</text></g>
-  <text x="32" y="96" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">Retail self-checkout: scan barcodes with the phone camera, pay by card</text><text x="32" y="118" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">/ UPI / Razorpay, get a GST invoice with a signed QR exit pass. Staff</text><text x="32" y="140" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#cbd5e1">dashboard for inventory, sales and refunds.</text>
-  <g transform="translate(32,180)">
-      <rect width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="38" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">Node.js</text>
-    </g><g transform="translate(115,180)">
-      <rect width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="38" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">Express</text>
-    </g><g transform="translate(198,180)">
-      <rect width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="38" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">MongoDB</text>
-    </g><g transform="translate(281,180)">
-      <rect width="84" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="42" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">Razorpay</text>
-    </g><g transform="translate(372,180)">
-      <rect width="46" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.45"/>
-      <text x="23" y="17.32" text-anchor="middle" font-family="'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffffff" fill-opacity="0.95">PWA</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="230" viewBox="0 0 590 230" role="img" aria-label="Smart Self-Checkout: Retail self-checkout PWA: scan barcodes with the phone camera, pay by card, UPI or Razorpay, and get a GST invoice with a signed QR exit pass. Staff dashboard for inventory, sales and refunds.">
+<title>Smart Self-Checkout: Retail self-checkout PWA: scan barcodes with the phone camera, pay by card, UPI or Razorpay, and get a GST invoice with a signed QR exit pass. Staff dashboard for inventory, sales and refunds.</title>
+<defs>
+<linearGradient id="psmartselfcheckoutg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b0e"/><stop offset="1" stop-color="#15161a"/></linearGradient>
+<linearGradient id="psmartselfcheckoutp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient>
+<linearGradient id="psmartselfcheckoute" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.18"/></linearGradient>
+<filter id="psmartselfcheckoutb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="41"/></filter>
+<clipPath id="psmartselfcheckoutc"><rect width="590" height="230" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#psmartselfcheckoutc)">
+<rect width="590" height="230" fill="url(#psmartselfcheckoutg)"/>
+<g filter="url(#psmartselfcheckoutb)"><circle cx="71" cy="12" r="127" fill="#ffffff" opacity="0.07"/><circle cx="543" cy="230" r="138" fill="#9ca3af" opacity="0.08"/></g>
+<rect x="0.5" y="0.5" width="589" height="229" rx="20" fill="url(#psmartselfcheckoutp)" stroke="url(#psmartselfcheckoute)"/>
+<text x="30" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="650" fill="#f4f4f5" text-anchor="start">Smart Self-Checkout</text><rect x="498" y="32" width="62" height="24" rx="12" fill="#ffffff" fill-opacity="0.9"/><circle cx="512" cy="44" r="3.5" fill="#0b0b0e"/><text x="521" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0b0b0e" text-anchor="start">LIVE</text><text x="30" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#b4b4bb" text-anchor="start">Retail self-checkout PWA: scan barcodes with the phone camera, pay</text><text x="30" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#b4b4bb" text-anchor="start">by card, UPI or Razorpay, and get a GST invoice with a signed QR</text><text x="30" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#b4b4bb" text-anchor="start">exit pass. Staff dashboard for inventory, sales and refunds.</text><rect x="30" y="180" width="68" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="64.0" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">Node.js</text><rect x="106" y="180" width="68" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="140.0" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">Express</text><rect x="182" y="180" width="68" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="216.0" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">MongoDB</text><rect x="258" y="180" width="75" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="295.5" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">Razorpay</text><rect x="341" y="180" width="41" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/><text x="361.5" y="197.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#d4d4d8" text-anchor="middle">PWA</text>
+</g>
 </svg>
